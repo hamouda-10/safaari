@@ -1,0 +1,8 @@
+{
+  "name": "سفاري — حجز رحلات وتذاكر مصر",
+  "description": "منصة سفاري المتكاملة لحجز تذاكر أفضل أماكن السفاري والملاهي والمعالم التاريخية في مصر بتجربة بصرية تفاعلية فريدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
